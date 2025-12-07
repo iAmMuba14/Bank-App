@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="750.0" prefWidth="850.0" styleClass="create_client_container" stylesheets="@../../styles/createClient.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mazebank.mazebankfxmaven.Controllers.Admin.CreateClientController">
+   <children>
+      <Text layoutX="47.0" layoutY="51.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Create New Client Account" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="14.0" />
+      <VBox fillWidth="false" layoutX="14.0" layoutY="34.0" prefHeight="700.0" prefWidth="600.0" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="40.0">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="First Name" />
+            <TextField fx:id="firstName_field" />
+            <Text layoutX="10.0" layoutY="23.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Last Name" />
+            <TextField fx:id="lastName_field" layoutX="10.0" layoutY="296.0" />
+            <Text layoutX="10.0" layoutY="65.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Password" />
+            <TextField fx:id="password_field" layoutX="10.0" layoutY="269.0" />
+            <Text layoutX="10.0" layoutY="107.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Payee Address" />
+            <CheckBox fx:id="payee_addr_checkBox" mnemonicParsing="false" text="CheckBox" />
+            <Label fx:id="payee_addr_lbl" styleClass="payee_address_lbl" text="Label" />
+            <CheckBox fx:id="checking_acc_checkBox" layoutX="10.0" layoutY="149.0" mnemonicParsing="false" text="Add Checking Account" />
+            <Text layoutX="10.0" layoutY="23.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Checking Account Balance:" />
+            <TextField fx:id="checking_amount_field" layoutX="10.0" layoutY="26.0" />
+            <CheckBox fx:id="savings_acc_checkBox" layoutX="10.0" layoutY="185.0" mnemonicParsing="false" text="Add Savings Account" />
+            <Text layoutX="10.0" layoutY="215.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Savings Account Balance:" />
+            <TextField fx:id="savings_amount_field" layoutX="10.0" layoutY="219.0" />
+            <Button fx:id="create_client_btn" mnemonicParsing="false" text="Create New Client" />
+            <Label fx:id="error_lbl" layoutX="10.0" layoutY="170.0" styleClass="error" text="error" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
