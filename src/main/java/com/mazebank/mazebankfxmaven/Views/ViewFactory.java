@@ -8,6 +8,7 @@ import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
+import javafx.scene.image.Image;
 import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 
@@ -82,32 +83,14 @@ public class ViewFactory {
 
     public void showLoginWindow() {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/login.fxml"));
-        Scene scene = null;
-        try {
-            scene = new Scene(loader.load());
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-        Stage stage = new Stage();
-        stage.setScene(scene);
-        stage.setTitle("Maze Bank");
-        stage.show();
+        createStage(loader);
     }
 
     public void showClientWindow() {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/Client/client.fxml"));
         ClientController clientController = new ClientController();
         loader.setController(clientController);
-        Scene scene = null;
-        try {
-            scene = new Scene(loader.load());
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-        Stage stage = new Stage();
-        stage.setScene(scene);
-        stage.setTitle("Maze Bank");
-        stage.show();
+        createStage(loader);
     }
 
     // Admin
@@ -152,6 +135,10 @@ public class ViewFactory {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/Admin/admin.fxml"));
         AdminController adminController = new AdminController();
         loader.setController(adminController);
+        createStage(loader);
+    }
+
+    private void createStage(FXMLLoader loader) {
         Scene scene = null;
         try {
             scene = new Scene(loader.load());
@@ -160,7 +147,9 @@ public class ViewFactory {
         }
         Stage stage = new Stage();
         stage.setScene(scene);
+        stage.setResizable(false);
         stage.setTitle("Maze Bank");
+        stage.getIcons().add(new Image(String.valueOf(getClass().getResource("/images/bank.png"))));
         stage.show();
     }
 

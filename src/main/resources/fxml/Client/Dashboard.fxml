@@ -71,7 +71,7 @@
       <VBox layoutX="669.0" layoutY="409.0" prefHeight="366.0" prefWidth="240.0" styleClass="new_trans_container" AnchorPane.bottomAnchor="14.0" AnchorPane.rightAnchor="14.0">
          <children>
             <Label text="Payee Address" />
-            <TextField fx:id="payee_Addr" />
+            <TextField fx:id="payee_Address" />
             <Label layoutX="10.0" layoutY="10.0" text="Amount in $" />
             <TextField fx:id="amount_field" layoutX="10.0" layoutY="27.0" />
             <Label layoutX="10.0" layoutY="52.0" text="Message(optional)" />
